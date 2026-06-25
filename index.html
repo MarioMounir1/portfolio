@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mario Mounir — Backend & Mobile Developer</title>
+  <meta name="description" content="Portfolio of Mario Mounir, a passionate Backend & Mobile Developer specializing in Node.js, Flutter, Python, and more." />
+  <meta property="og:title" content="Mario Mounir — Developer Portfolio" />
+  <meta property="og:description" content="Backend & Mobile Developer. Building fast, scalable systems and beautiful mobile apps." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ──────────────── CURSOR GLOW ──────────────── -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ──────────────── NAV ──────────────── -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" id="nav-logo">MM<span class="dot">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#github" class="nav-link">GitHub</a></li>
+      </ul>
+      <a href="https://github.com/MarioMounir1" target="_blank" rel="noopener" class="btn btn-outline nav-cta" id="nav-cta">
+        View GitHub
+      </a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ──────────────── HERO ──────────────── -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-blob blob-1"></div>
+      <div class="hero-blob blob-2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge" id="hero-badge">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <h1 class="hero-title" id="hero-title">
+        <span class="hero-greeting">Hi, I'm</span>
+        <span class="hero-name">Mario Mounir</span>
+        <span class="hero-role">
+          <span class="role-static">I build </span>
+          <span class="role-dynamic" id="roleDynamic">scalable backends</span>
+        </span>
+      </h1>
+      <p class="hero-bio" id="hero-bio">
+        "Victory is reserved for those who are willing to pay its price."
+        <br /><br />
+        Backend &amp; Mobile Developer with a passion for building fast, reliable systems
+        and beautiful cross-platform apps. I love solving complex problems and turning ideas
+        into production-ready software.
+      </p>
+      <div class="hero-actions" id="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 3h7v7H3z"/><path d="M14 3h7v7h-7z"/><path d="M3 14h7v7H3z"/><path d="M14 14h7v7h-7z"/></svg>
+          View Projects
+        </a>
+        <a href="https://github.com/MarioMounir1" target="_blank" rel="noopener" class="btn btn-ghost">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+          GitHub Profile
+        </a>
+      </div>
+      <div class="hero-stats" id="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-count="3">0</span>
+          <span class="stat-label">Public Repos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="5">0</span>
+          <span class="stat-label">Languages</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-count="2">0</span>
+          <span class="stat-label">Years Active</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="code-card" id="codeCard">
+        <div class="code-card-header">
+          <span class="cc-dot cc-red"></span>
+          <span class="cc-dot cc-yellow"></span>
+          <span class="cc-dot cc-green"></span>
+          <span class="cc-filename">mario.ts</span>
+        </div>
+        <pre class="code-card-body"><code><span class="c-keyword">const</span> <span class="c-var">mario</span> <span class="c-op">=</span> {
+  <span class="c-prop">name</span><span class="c-op">:</span> <span class="c-str">"Mario Mounir"</span>,
+  <span class="c-prop">role</span><span class="c-op">:</span> <span class="c-str">"Backend Developer"</span>,
+  <span class="c-prop">stack</span><span class="c-op">:</span> [
+    <span class="c-str">"Node.js"</span>,
+    <span class="c-str">"Flutter"</span>,
+    <span class="c-str">"Python"</span>,
+    <span class="c-str">"TypeScript"</span>
+  ],
+  <span class="c-prop">motto</span><span class="c-op">:</span> <span class="c-str">"Pay the price,</span>
+         <span class="c-str"> reap the victory"</span>
+};</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ──────────────── ABOUT ──────────────── -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm <strong>Mario Mounir</strong>, a passionate Backend &amp; Mobile Developer based in Egypt.
+            I love crafting reliable server-side systems and cross-platform mobile experiences with Flutter.
+          </p>
+          <p>
+            My journey in software development started in 2020 and since then I've been obsessed with
+            learning new technologies, writing clean code, and building things that make a difference.
+          </p>
+          <p>
+            When I'm not coding, I'm constantly exploring new frameworks, contributing to open-source,
+            and pushing myself to grow every single day.
+          </p>
+          <div class="about-chips">
+            <span class="chip">Problem Solver</span>
+            <span class="chip">Clean Code</span>
+            <span class="chip">Fast Learner</span>
+            <span class="chip">Team Player</span>
+          </div>
+        </div>
+        <div class="about-cards reveal">
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7H4a2 2 0 00-2 2v6a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 3H8a2 2 0 00-2 2v2h12V5a2 2 0 00-2-2z"/><path d="M8 17v2a2 2 0 002 2h4a2 2 0 002-2v-2"/></svg>
+            </div>
+            <div>
+              <h3>Backend Dev</h3>
+              <p>Node.js, Python, REST APIs, Databases</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+            </div>
+            <div>
+              <h3>Mobile Dev</h3>
+              <p>Flutter, Dart — iOS &amp; Android</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+            </div>
+            <div>
+              <h3>Always Learning</h3>
+              <p>Exploring new tech &amp; frameworks daily</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <h3>Clean &amp; Scalable</h3>
+              <p>Writing code that lasts</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ──────────────── SKILLS ──────────────── -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Tech Stack</span>
+        <h2 class="section-title">Skills &amp; Technologies</h2>
+      </div>
+
+      <div class="skills-categories reveal">
+        <button class="skill-cat active" data-cat="all">All</button>
+        <button class="skill-cat" data-cat="backend">Backend</button>
+        <button class="skill-cat" data-cat="mobile">Mobile</button>
+        <button class="skill-cat" data-cat="database">Database</button>
+        <button class="skill-cat" data-cat="tools">Tools</button>
+      </div>
+
+      <div class="skills-grid" id="skillsGrid">
+
+        <!-- Backend -->
+        <div class="skill-card reveal" data-cat="backend">
+          <div class="skill-icon" style="background: hsl(25, 80%, 95%); color: hsl(25, 80%, 40%);">
+            <svg width="28" height="28" viewBox="0 0 128 128"><path fill="currentColor" d="M112.771 30.334L68.674 4.729c-2.781-1.584-6.588-1.584-9.348 0L15.23 30.334C12.344 31.985 10 35.962 10 39.294v51.201c0 3.333 2.344 7.31 5.23 8.96l44.097 25.605c2.781 1.584 6.588 1.584 9.348 0l44.097-25.605c2.886-1.65 5.23-5.627 5.23-8.96V39.294c0-3.332-2.344-7.309-5.231-8.96zm-36.89 76.709c0 .613-.575 1.368-1.269 1.732l-9.468 5.502c-.694.365-1.269.05-1.269-.613v-4.087c0-.663.575-1.48 1.269-1.845l9.468-5.502c.694-.365 1.269-.05 1.269.613v4.2zm-4.27-43.63c0 .656-.516 1.258-1.17 1.624l-23.5 13.625c-.656.365-1.17.05-1.17-.606V73.55c0-.656.514-1.258 1.17-1.624l23.5-13.625c.656-.365 1.17-.05 1.17.606v4.506z"/></svg>
+          </div>
+          <h3 class="skill-name">Node.js</h3>
+          <p class="skill-level">Advanced</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w: 85%"></div></div>
+        </div>
+
+        <div class="skill-card reveal" data-cat="backend">
+          <div class="skill-icon" style="background: hsl(215, 80%, 95%); color: hsl(215, 80%, 40%);">
+            <svg width="28" height="28" viewBox="0 0 128 128"><path fill="currentColor" d="M117.5 33.5l.3-.2c-.6-1.1-1.5-2.1-2.4-2.6L64.8 2.9c-.8-.5-1.9-.7-3.1-.7-1.2 0-2.3.3-3.1.7l-50 28.1C7.3 32 6 34.4 6 36.9v55.7c0 2.4 1.3 4.8 3.5 6l49.9 28.2c.8.5 1.9.7 3.1.7 1.2 0 2.3-.3 3.1-.7l50-28.2c2.2-1.2 3.5-3.6 3.5-6V36.9c-.1-1.4-.6-2.7-1.6-3.4zM64 8.7l46.5 26.2-16.8 9.5-29.7-16.7V8.7zm-3 105.8L14.5 88.2V38L48.2 57l.3.2v40.8l12.5 7v9.5zM17.4 34.9L64 8.7v19.2l-29.5 16.7h-.1L17.4 34.9zm8.4 57.2V68.5l12.5 7v23.6l-12.5-7zm16.5 9.3V78.8l22.5 12.7v21.3l-22.5-12.4zm87.7-13.2L80 115.5V94.2l28.2-16.1 21.8 12.3zm3-5.2L100.5 69.4l-3 1.7V52.7l32.5-18.4v48.7z"/></svg>
+          </div>
+          <h3 class="skill-name">Express.js</h3>
+          <p class="skill-level">Advanced</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w: 82%"></div></div>
+        </div>
+
+        <div class="skill-card reveal" data-cat="backend">
+          <div class="skill-icon" style="background: hsl(195, 70%, 95%); color: hsl(195, 70%, 35%);">
+            <svg width="28" height="28" viewBox="0 0 128 128"><path fill="currentColor" d="M49.33 62h29.159C86.606 62 93 55.132 93 46.981V19.183c0-7.912-6.632-13.856-14.555-15.176-5.014-.835-10.195-1.215-15.187-1.028-5.316.199-10.378 1.007-14.701 2.138C37.022 7.513 35 13.559 35 19.183V30h29v4H23.776c-8.484 0-15.914 5.098-18.237 14.811-2.681 11.12-2.801 18.096 0 29.749C7.515 86.907 12.52 93 21.003 93H31V79.952C31 70.315 39.428 62 49.33 62zm-1.838-39.11c-3.026 0-5.478-2.479-5.478-5.545 0-3.079 2.451-5.581 5.478-5.581 3.015 0 5.478 2.502 5.478 5.581 0 3.066-2.463 5.545-5.478 5.545zm74.789 25.852C120.183 41.944 115.177 36 106.695 36H96.999v12.567C97 58.234 88.424 66 78.489 66H49.33C41.552 66 35 72.515 35 80.302v27.808c0 7.913 6.874 12.567 14.555 15.176 9.146 2.945 17.999 3.478 29.092 0C87.525 120.884 93 116.45 93 108.11V97H64v-4h43.005c8.484 0 11.647-5.776 14.537-14.925 2.98-9.404 2.853-18.426 0-30.333zm-44.61 42.621c3.027 0 5.479 2.479 5.479 5.545 0 3.079-2.452 5.581-5.479 5.581-3.015 0-5.478-2.502-5.478-5.581 0-3.066 2.463-5.545 5.478-5.545z"/></svg>
+          </div>
+          <h3 class="skill-name">Python</h3>
+          <p class="skill-level">Intermediate</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w: 75%"></div></div>
+        </div>
+
+        <div class="skill-card reveal" data-cat="backend">
+          <div class="skill-icon" style="background: hsl(215, 70%, 95%); color: hsl(215, 65%, 40%);">
+            <svg width="28" height="28" viewBox="0 0 128 128"><path fill="currentColor" d="M1.5 63.91v62.5h125v-125H1.5zm100.73-5a15.56 15.56 0 017.82 4.5 20.58 20.58 0 013 4c0 .16-5.4 3.81-8.69 5.85-.12.08-.6-.44-1.13-1.23a7.09 7.09 0 00-5.87-3.53c-3.79-.26-6.23 1.73-6.21 5a4.58 4.58 0 00.54 2.34c.83 1.73 2.38 2.76 7.24 4.86 8.95 3.85 12.78 6.39 15.16 10 2.66 4 3.25 10.46 1.45 15.24-2 5.2-6.9 8.73-13.83 9.9a38.32 38.32 0 01-9.52-.1 23 23 0 01-12.72-6.63c-1.15-1.27-3.39-4.58-3.25-4.82a9.34 9.34 0 011.15-.73l4.6-2.64 3.59-2.08.75 1.11a16.78 16.78 0 004.74 4.54c4 2.1 9.46 1.81 12.16-.62a5.43 5.43 0 00.69-6.92c-1-1.39-3-2.56-8.59-5-6.45-2.78-9.23-4.5-11.77-7.24a16.48 16.48 0 01-3.43-8.61 24.43 24.43 0 01.2-7c1.28-5.33 5.31-9 11.13-10.41a28.86 28.86 0 017.08-.33zm-30.27.24h9.74L57.16 91.6h-11z"/></svg>
+          </div>
+          <h3 class="skill-name">TypeScript</h3>
+          <p class="skill-level">Advanced</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w: 88%"></div></div>
+        </div>
+
+        <!-- Mobile -->
+        <div class="skill-card reveal" data-cat="mobile">
+          <div class="skill-icon" style="background: hsl(190, 80%, 95%); color: hsl(190, 70%, 35%);">
+            <svg width="28" height="28" viewBox="0 0 128 128"><path fill="currentColor" d="M12.3 64.2C11.8 32.5 37.3 6.3 69 5.8s58.1 25.2 58.6 56.9c.3 17.9-7.8 34-20.9 44.6L69 128 21.2 107.3c-5.9-7.4-8.9-16.6-8.9-25.7v-17.4zm77.1-5.6H38.6c-.8 0-1.5.7-1.5 1.5v6.4c0 .8.7 1.5 1.5 1.5h50.8c.8 0 1.5-.7 1.5-1.5v-6.4c0-.9-.7-1.5-1.5-1.5z"/></svg>
+          </div>
+          <h3 class="skill-name">Flutter</h3>
+          <p class="skill-level">Advanced</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w: 90%"></div></div>
+        </div>
+
+        <div class="skill-card reveal" data-cat="mobile">
+          <div class="skill-icon" style="background: hsl(190, 70%, 93%); color: hsl(190, 65%, 38%);">
+            <svg width="28" height="28" viewBox="0 0 128 128"><path fill="currentColor" d="M88.493 0H39.507c-3.407 0-6.173 2.766-6.173 6.173v115.655c0 3.407 2.766 6.173 6.173 6.173h48.986c3.407 0 6.173-2.766 6.173-6.173V6.173C94.666 2.766 91.9 0 88.493 0zM64 120.973a4.125 4.125 0 110-8.25 4.125 4.125 0 010 8.25zm24.493-14.21H39.507V16.898h48.986v89.865z"/></svg>
+          </div>
+          <h3 class="skill-name">Dart</h3>
+          <p class="skill-level">Advanced</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w: 88%"></div></div>
+        </div>
+
+        <div class="skill-card reveal" data-cat="mobile">
+          <div class="skill-icon" style="background: hsl(210, 80%, 95%); color: hsl(210, 70%, 40%);">
+            <svg width="28" height="28" viewBox="0 0 128 128"><path fill="currentColor" d="M87.1 11.5H40.9C24.9 11.5 12 24.5 12 40.4v47.1c0 16 12.9 28.9 28.9 28.9h46.2C103.1 116.4 116 103.5 116 87.5V40.4c0-15.9-12.9-28.9-28.9-28.9zm9.1 46.2H67.4v28.8h-7.2V57.7H31.7V50.5h28.5V21.8h7.2v28.7H96.2v7.2z"/></svg>
+          </div>
+          <h3 class="skill-name">Swift</h3>
+          <p class="skill-level">Beginner</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w: 35%"></div></div>
+        </div>
+
+        <div class="skill-card reveal" data-cat="mobile">
+          <div class="skill-icon" style="background: hsl(155, 60%, 95%); color: hsl(155, 60%, 35%);">
+            <svg width="28" height="28" viewBox="0 0 128 128"><path fill="currentColor" d="M2 63.9V114h14.6V91.8H29V114h14.7V63.9H29V78.1H16.6V63.9H2zm71 0v50.1h14.7V91.8h12.4c14.5 0 23.2-7.3 23.2-21.2 0-12.8-8.4-20.6-22.1-20.6-10 0-28.2 0-28.2-.1zm14.7 12.6h12.4c5.3 0 8.4 2.8 8.4 7.8 0 5.2-3.5 8.3-9.1 8.3H87.7V76.5z"/></svg>
+          </div>
+          <h3 class="skill-name">Kotlin</h3>
+          <p class="skill-level">Beginner</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w: 30%"></div></div>
+        </div>
+
+        <!-- Database -->
+        <div class="skill-card reveal" data-cat="database">
+          <div class="skill-icon" style="background: hsl(30, 80%, 95%); color: hsl(30, 80%, 38%);">
+            <svg width="28" height="28" viewBox="0 0 128 128"><path fill="currentColor" d="M64 19.9C29.8 19.9 2 30.4 2 43.6v40.8C2 97.6 29.8 108.1 64 108.1s62-10.5 62-23.7V43.6C126 30.4 98.2 19.9 64 19.9zm0 7.4c30.9 0 54.6 9.5 54.6 16.3S94.9 59.9 64 59.9 9.4 50.4 9.4 43.6 33.1 27.3 64 27.3zm54.6 56.7c0 6.8-23.7 16.3-54.6 16.3S9.4 90.8 9.4 84V73.6c10.2 6.2 29.2 9.9 54.6 9.9s44.4-3.7 54.6-9.9V84zm0-30c0 6.8-23.7 16.3-54.6 16.3S9.4 60.8 9.4 54V43.6c10.2 6.2 29.2 9.9 54.6 9.9s44.4-3.7 54.6-9.9V54z"/></svg>
+          </div>
+          <h3 class="skill-name">SQL</h3>
+          <p class="skill-level">Intermediate</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w: 72%"></div></div>
+        </div>
+
+        <div class="skill-card reveal" data-cat="database">
+          <div class="skill-icon" style="background: hsl(130, 60%, 95%); color: hsl(130, 55%, 35%);">
+            <svg width="28" height="28" viewBox="0 0 128 128"><path fill="currentColor" d="M116.1 58.9c-5.9-1.2-10.1-4.2-12.1-8.9-1.3-3.1-.5-6.7 2.2-10.5 5.3-7.3 4.3-16.7-2.6-22.5-5.1-4.3-10.7-5.8-17.9-4.8-3.5.5-6.4 1.8-8.8 2.5-2.7.8-5.4 1.2-8.1 1.2-2.7 0-5.4-.4-8.1-1.2-2.3-.7-5.3-2-8.8-2.5-7.2-1-12.8.5-17.9 4.8-6.9 5.8-7.9 15.2-2.6 22.5 2.7 3.8 3.5 7.4 2.2 10.5-2 4.7-6.2 7.7-12.1 8.9C8.1 60.9 2 67.5 2 76.2c0 8.5 5.9 15.9 14.3 17.6 6.8 1.4 11.4 5.1 12.8 10.2.9 3.3-.2 7-3.3 11.1-3.7 4.9-3.5 11.5.5 15.8 2.7 2.9 6.4 4.5 10.4 4.5 3.3 0 6.4-1 8.6-2.7 5.5-4.2 10.4-5.2 15.9-3.4l.2.1c1.9.6 3.8.9 5.7.9 2 0 4.1-.3 6-.9.8-.3 1.6-.5 2.4-.7h.1c5.2-1.3 10.1-.4 15.3 3.5l.1.1c.7.5 1.5 1 2.4 1.4 1.9.9 4 1.4 6.2 1.6h.8c4.3 0 8.1-1.6 10.9-4.5 3.9-4.1 4.2-10.7.7-15.5-3.2-4.3-4.3-8-3.3-11.3 1.4-4.9 5.9-8.6 12.5-10.1 8.5-1.9 14.4-9.3 14.4-17.7 0-8.7-6.1-15.3-15.4-17.3zM64 94.4c-16.2 0-29.4-13.2-29.4-29.4S47.8 35.6 64 35.6 93.4 48.8 93.4 65 80.2 94.4 64 94.4z"/></svg>
+          </div>
+          <h3 class="skill-name">NoSQL / MongoDB</h3>
+          <p class="skill-level">Intermediate</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w: 70%"></div></div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-card reveal" data-cat="tools">
+          <div class="skill-icon" style="background: hsl(0, 5%, 93%); color: hsl(0, 0%, 20%);">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+          </div>
+          <h3 class="skill-name">Git &amp; GitHub</h3>
+          <p class="skill-level">Advanced</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w: 85%"></div></div>
+        </div>
+
+        <div class="skill-card reveal" data-cat="tools">
+          <div class="skill-icon" style="background: hsl(200, 80%, 95%); color: hsl(200, 75%, 38%);">
+            <svg width="28" height="28" viewBox="0 0 128 128"><path fill="currentColor" d="M124.8 52.1L75.9 3.2c-3.2-3.2-8.5-3.2-11.8 0l-10.7 10.7 13.4 13.4c3.1-1 6.6-.3 9 2.1 2.4 2.5 3.1 6 2.1 9.1l12.9 12.9c3.1-1 6.6-.3 9.1 2.1 3.4 3.4 3.4 9 0 12.4-3.4 3.4-9 3.4-12.4 0-2.6-2.6-3.2-6.4-1.8-9.6l-12-12v31.5c.8.4 1.6 1 2.3 1.6 3.4 3.4 3.4 9 0 12.4-3.4 3.4-9 3.4-12.4 0-3.4-3.4-3.4-9 0-12.4.9-.9 1.9-1.5 3-2V40.9c-1.1-.5-2.1-1.2-3-2.1-2.6-2.6-3.2-6.5-1.7-9.7L48.3 15.7 3.2 60.8c-3.2 3.2-3.2 8.5 0 11.8l48.9 48.9c3.2 3.2 8.5 3.2 11.8 0l60.9-60.9c3.3-3.4 3.3-8.7 0-12.5z"/></svg>
+          </div>
+          <h3 class="skill-name">REST APIs</h3>
+          <p class="skill-level">Advanced</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w: 87%"></div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ──────────────── PROJECTS ──────────────── -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <article class="project-card reveal featured">
+          <div class="project-accent" style="--accent: hsl(215, 80%, 55%)"></div>
+          <div class="project-header">
+            <div class="project-icon" style="background: hsl(215, 80%, 95%); color: hsl(215, 70%, 45%);">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/MarioMounir1/Egyptain-Cal" target="_blank" rel="noopener" class="project-link-btn" title="View on GitHub">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <span class="project-featured-badge">Featured</span>
+            <h3 class="project-title">Egyptian Calendar</h3>
+            <p class="project-desc">
+              A cross-platform mobile application featuring the Egyptian Coptic calendar system.
+              Built with Flutter and backed by a TypeScript service, it seamlessly converts between
+              Gregorian and Coptic dates with a clean, intuitive UI.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Flutter</span>
+              <span class="tech-tag">Dart</span>
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">iOS</span>
+              <span class="tech-tag">Android</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-accent" style="--accent: hsl(155, 60%, 48%)"></div>
+          <div class="project-header">
+            <div class="project-icon" style="background: hsl(155, 60%, 95%); color: hsl(155, 55%, 38%);">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/MarioMounir1" target="_blank" rel="noopener" class="project-link-btn" title="View on GitHub">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Backend API Service</h3>
+            <p class="project-desc">
+              A RESTful API built with Node.js and Express, featuring authentication, rate limiting,
+              and database integration. Designed for scalability and clean architecture following
+              best practices.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Express</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">REST API</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-accent" style="--accent: hsl(280, 60%, 55%)"></div>
+          <div class="project-header">
+            <div class="project-icon" style="background: hsl(280, 60%, 95%); color: hsl(280, 55%, 45%);">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/MarioMounir1" target="_blank" rel="noopener" class="project-link-btn" title="View on GitHub">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Flutter Mobile App</h3>
+            <p class="project-desc">
+              A cross-platform mobile application built with Flutter and Dart, delivering
+              a seamless user experience across iOS and Android. Features modern UI design
+              patterns and state management.
+            </p>
+            <div class="project-tech">
+              <span class="tech-tag">Flutter</span>
+              <span class="tech-tag">Dart</span>
+              <span class="tech-tag">Firebase</span>
+              <span class="tech-tag">BLoC</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="projects-cta reveal">
+        <a href="https://github.com/MarioMounir1" target="_blank" rel="noopener" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+          See All on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ──────────────── GITHUB STRIP ──────────────── -->
+  <section class="section github-section" id="github">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Open Source</span>
+        <h2 class="section-title">GitHub Activity</h2>
+      </div>
+      <div class="github-strip reveal">
+        <div class="github-card">
+          <img src="https://avatars.githubusercontent.com/u/68500971?v=4" alt="Mario Mounir GitHub Avatar" class="github-avatar" />
+          <div class="github-info">
+            <h3>@MarioMounir1</h3>
+            <p>Backend &amp; Mobile Developer</p>
+            <div class="github-meta">
+              <span>📦 3 Repos</span>
+              <span>🗓 Since 2020</span>
+            </div>
+          </div>
+          <a href="https://github.com/MarioMounir1" target="_blank" rel="noopener" class="btn btn-primary github-follow-btn">
+            Follow on GitHub
+          </a>
+        </div>
+        <div class="github-langs">
+          <h4>Top Languages</h4>
+          <div class="lang-bars">
+            <div class="lang-bar-item">
+              <span class="lang-name">TypeScript</span>
+              <div class="lang-bar"><div class="lang-fill" style="--w: 53%; --c: hsl(215, 70%, 55%)"></div></div>
+              <span class="lang-pct">53%</span>
+            </div>
+            <div class="lang-bar-item">
+              <span class="lang-name">Dart</span>
+              <div class="lang-bar"><div class="lang-fill" style="--w: 44%; --c: hsl(190, 70%, 45%)"></div></div>
+              <span class="lang-pct">44%</span>
+            </div>
+            <div class="lang-bar-item">
+              <span class="lang-name">CSS</span>
+              <div class="lang-bar"><div class="lang-fill" style="--w: 2%; --c: hsl(240, 60%, 55%)"></div></div>
+              <span class="lang-pct">2%</span>
+            </div>
+            <div class="lang-bar-item">
+              <span class="lang-name">JavaScript</span>
+              <div class="lang-bar"><div class="lang-fill" style="--w: 1%; --c: hsl(50, 90%, 50%)"></div></div>
+              <span class="lang-pct">~1%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ──────────────── FOOTER ──────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="nav-logo">MM<span class="dot">.</span></span>
+          <p>"Victory is reserved for those who are willing to pay its price."</p>
+        </div>
+        <div class="footer-links">
+          <a href="https://github.com/MarioMounir1" target="_blank" rel="noopener" class="footer-link">GitHub</a>
+          <a href="#about" class="footer-link">About</a>
+          <a href="#skills" class="footer-link">Skills</a>
+          <a href="#projects" class="footer-link">Projects</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Mario Mounir. Built with ❤️ and clean code.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
